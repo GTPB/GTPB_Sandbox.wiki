@@ -1,4 +1,4 @@
-Welcome to the GTPB_Sandbox wiki!
+Welcome to the IBT2020 FAQ wiki!
 
 ### Are the Linux and Windows Operating Systems compatible?
 
